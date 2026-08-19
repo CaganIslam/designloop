@@ -23,9 +23,9 @@ body:
     attributes:
       label: Priority (relative to the milestone)
       options:
-        - "high — needed this milestone"
-        - "medium — by next milestone"
-        - "low — anytime before final"
+        - "high - needed this milestone"
+        - "medium - by next milestone"
+        - "low - anytime before final"
     validations:
       required: true
   - type: textarea

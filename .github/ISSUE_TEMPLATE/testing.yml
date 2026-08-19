@@ -1,5 +1,5 @@
 name: Testing / QA
-description: A verification task — unit/contract/flow coverage, a manual QA checklist, or a bug hunt.
+description: A verification task - unit/contract/flow coverage, a manual QA checklist, or a bug hunt.
 title: "QA: "
 labels: ["testing"]
 body:
@@ -50,5 +50,5 @@ body:
       label: Checklist
       description: One checkbox per scenario; tag each with its source PR. Tick as evidence.
       placeholder: |
-        - [ ] Scenario A (#PR) — expected ...
-        - [ ] Scenario B (#PR) — expected ...
+        - [ ] Scenario A (#PR) - expected ...
+        - [ ] Scenario B (#PR) - expected ...
